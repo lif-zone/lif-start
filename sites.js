@@ -16,7 +16,7 @@ export const sites = {
     title: 'Lifcoin Miner',
     //icon: '/.lif/git/github.com/microsoft/fluentui-emoji/assets/Pick/3D/pick_3d.png',
     icon: './miner.png',
-    url: 'https://wallet.lif/?mine=1',
+    url: 'https://wallet.lif/?mine',
     git: 'https://github.com/lif-zone/lif-wallet',
   },
   explorer: {

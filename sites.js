@@ -25,6 +25,12 @@ export const sites = {
     url: 'https://explorer.lif',
     git: 'https://github.com/lif-zone/lif-explorer',
   },
+  whois: {
+    title: 'WHOIS',
+    icon: '/.lif/git/github.com/kemalgoksu/whois-lookup@ee99a47821f21e937f32374e4867189da1d114de/icons/icon-128.png',
+    url: 'https://whois.lif',
+    git: 'https://github.com/lif-zone/lif-whois',
+  },
   fullnode: {
     title: 'Lifcoin Fullnode',
     //icon: '/.lif/git/github.com/lif-zone/lif-coin/browser/lif_node.png',

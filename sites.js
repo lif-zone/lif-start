@@ -34,7 +34,8 @@ export const sites = {
   fullnode: {
     title: 'Lifcoin Fullnode',
     //icon: '/.lif/git/github.com/lif-zone/lif-coin/browser/lif_node.png',
-    icon: './lif_node.png',
+    //icon: './lif_node.png',
+    icon: '/.lif/npm/lif-kernel/lif_coin.svg',
     url: 'https://fullnode.lif/lif',
     git: 'https://github.com/lif-zone/lif-coin',
   },

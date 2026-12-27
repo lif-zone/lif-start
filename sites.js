@@ -52,6 +52,18 @@ export const sites = {
     url: 'https://os.lif',
     git: 'https://github.com/lif-zone/lif-os',
   },
+  meet: {
+    title: 'Meet',
+    icon: '/.lif/git/github.com/lif-zone/videochat/docs/public/logo.png',
+    url: 'https://meet.lif',
+    git: 'https://github.com/lif-zone/videochat',
+  },
+  inscription: {
+    title: 'Inscriptions',
+    icon: '/.lif/git/github.com/microsoft/fluentui-emoji/assets/Scroll/3D/scroll_3d.png',
+    url: 'https://inscription.lif',
+    git: 'https://github.com/lif-zone/lif-inscription',
+  },
   basic: {
     title: 'React Example',
     //icon: '/.lif/git/github.com/glincker/thesvg/public/icons/react/default.svg',

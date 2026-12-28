@@ -58,6 +58,24 @@ export const sites = {
     url: 'https://meet.lif',
     git: 'https://github.com/lif-zone/videochat',
   },
+  pdf: {
+    title: 'PDF Editor',
+    icon: '/.lif/git/github.com/lif-zone/puter-apps/src/pdf//icon-128.png',
+    url: 'https://pdf.lif',
+    git: 'https://github.com/lif-zone/puter-apps',
+  },
+  docs: {
+    title: 'Docs',
+    icon: '/.lif/git/github.com/lif-zone/puter-apps/src/documents//icon-128.png',
+    url: 'https://docs.lif',
+    git: 'https://github.com/lif-zone/puter-apps',
+  },
+  sheets: {
+    title: 'Sheets',
+    icon: '/.lif/git/github.com/lif-zone/puter-apps/src/spreadsheet//icon-128.png',
+    url: 'https://sheets.lif',
+    git: 'https://github.com/lif-zone/puter-apps',
+  },
   inscription: {
     title: 'Inscriptions',
     icon: '/.lif/git/github.com/microsoft/fluentui-emoji/assets/Scroll/3D/scroll_3d.png',

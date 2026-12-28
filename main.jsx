@@ -1,7 +1,6 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import {lif_domain_parse, lif_url_tr, html_elm_frag_append,
-} from 'lif-kernel/util';
+import {lif_url_parse, html_elm_frag_append} from 'lif-kernel/util';
 import {sites} from './sites.js';
 
 const App = ()=>{
@@ -17,7 +16,7 @@ const App = ()=>{
     <div className="grid">
       {entries.map(([key, site])=>
         <a key={key} className="card" onClick={()=>{
-          window.location = lif_url_tr(site.url); }}>
+          window.location = lif_url_parse(site.url); }}>
           {site.icon
             ? <img className="card-icon" src={site.icon} />
             : <div className="card-icon placeholder">{site.title[0]}</div>

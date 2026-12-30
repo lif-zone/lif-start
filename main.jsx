@@ -2,6 +2,7 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import {lif_url_parse, html_elm_frag_append} from 'lif-kernel/util';
 import {sites} from './sites.js';
+import style from './style.css' with {type: 'css'};
 
 const App = ()=>{
   let entries = Object.entries(sites);
@@ -30,10 +31,10 @@ const App = ()=>{
 };
 
 function main(){
+  document.adoptedStyleSheets.push(style);
   // viewport for mobile
   html_elm_frag_append(document.head, `
     <meta name=viewport content='width=device-width, initial-scale=1' />
-    <link rel=stylesheet href="${import.meta.resolve('./style.css')}" />
   `);
   // start app
   let _root = document.body.appendChild(document.createElement('div'));

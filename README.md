@@ -13,6 +13,7 @@ Start menu for LIF sites.
 | WHOIS | [whois.pub.site](https://whois.pub.site) | [lif-zone/lif-whois](https://github.com/lif-zone/lif-whois) |
 | OS Desktop | [os.pub.site](https://os.pub.site) | [lif-zone/lif-os](https://github.com/lif-zone/lif-os) |
 | Meet | [meet.pub.site](https://meet.pub.site) | [lif-zone/videochat](https://github.com/lif-zone/videochat) |
+| Transcribe | [transcribe.pub.site](https://transcribe.pub.site) | [lif-zone/tinyasr](https://github.com/lif-zone/tinyasr) |
 | Docs | [docs.pub.site](https://docs.pub.site) | [lif-zone/puter-apps](https://github.com/lif-zone/puter-apps) |
 | PDF | [pdf.pub.site](https://pdf.pub.site) | [lif-zone/puter-apps](https://github.com/lif-zone/puter-apps) |
 | Sheets | [sheets.pub.site](https://sheets.pub.site) | [lif-zone/puter-apps](https://github.com/lif-zone/puter-apps) |

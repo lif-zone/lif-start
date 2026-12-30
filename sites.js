@@ -58,6 +58,12 @@ export const sites = {
     url: 'meet',
     git: 'https://github.com/lif-zone/videochat',
   },
+  transcribe: {
+    title: 'Transcribe',
+    icon: '/.lif/git/github.com/microsoft/fluentui-emoji/assets/Microphone/3D/microphone_3d.png',
+    url: 'transcribe',
+    git: 'https://github.com/lif-zone/tinyasr',
+  },
   pdf: {
     title: 'PDF Editor',
     icon: '/.lif/git/github.com/lif-zone/puter-apps/src/pdf//icon-128.png',
